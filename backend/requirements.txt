@@ -1,0 +1,14 @@
+flask
+flask-cors
+python-dotenv
+werkzeug
+langchain
+langchain-community
+langchain-google-genai
+langchain-chroma
+google-generativeai
+unstructured[pdf]
+pdf2image
+pdfminer.six
+pikepdf
+pypdf
